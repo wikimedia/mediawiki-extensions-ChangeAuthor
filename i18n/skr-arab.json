@@ -1,0 +1,30 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"changeauthor": "نظرثانی مصنف بدلو",
+	"changeauthor-desc": "نظرثانی دا مصنف بدلݨ دی اجازت ݙیندی ہے",
+	"changeauthor-title": "نظرثانی دا مصنف بدلو",
+	"changeauthor-search-box": "نظرثانیاں ڳولو",
+	"changeauthor-pagename-or-revid": "صفحہ ناں یا نظرثانی ID:",
+	"changeauthor-pagenameform-go": "ونڄو",
+	"changeauthor-comment": "تبصرہ:",
+	"changeauthor-changeauthors-multi": "{{PLURAL:$1|مصنف}} بدلو",
+	"changeauthor-explanation-multi": "ایں فارم نال تساں نظرثانی مصنف بدل سڳدے وے۔ بس ہیٹھ لسٹ وچ ہک یا ودھ ورتن آلا ناں بدلو، تبصرہ رلاؤ (اختیاری) تے \"مصنف بدلو\" بٹن تے کلک کرو۔",
+	"changeauthor-changeauthors-single": "مصنف بدلو",
+	"changeauthor-explanation-single": "ایں فارم نال تساں نظرثانی دا مصنف بدل سڳدے وے۔ بس ہیٹھ ورتن آلا ناں بدلو، تبصرہ رلاؤ (اختیاری) تے \"مصنف بدلو\" بٹن تے کلک کرو۔",
+	"changeauthor-invalid-username": "غلط ورتن آلا ناں \"$1\"۔",
+	"changeauthor-nosuchuser": "ایہو جہیا ورتن آلا \"$1\" کائنی۔",
+	"changeauthor-revview": "$2 دی نظرثانی #$1",
+	"changeauthor-nosuchtitle": "\"$1\" ناں آلا کُئی صفحہ کائنی۔",
+	"changeauthor-weirderror": "ٻہوں عجیب غلطی تھئی ہے۔\nمہربانی کرکے اپݨی درخواست ٻہوں کوشش کرو۔\nجے ایہ غلطی ݙکھائی ݙیندی رہوے، تاں ڈیٹا بیس شاید خراب ہے۔",
+	"changeauthor-invalidform": "مہربانی کرکے خاص فارم دی بجائے [[Special:ChangeAuthor|special page]] ݙتا فارم ورتو۔",
+	"changeauthor-success": "تُہاݙی درخواست کامیابی نال پروسیس تھئی ڳئی ہے۔",
+	"log-name-changeauth": "لکھاری تبدیلی لاگ",
+	"log-description-changeauth": "ایہہ نسخاں دے لکھاریاں وچ تبدیلیاں دی لاگ ہے۔",
+	"logentry-changeauth-changeauth": "$1 $3 دے {{int:Changeauthor-rev|$4}} دا لکھاری $5 توں $6 وچ بدلیا",
+	"action-changeauthor": "نظرثانی دا مصنف بدلو",
+	"right-changeauthor": "نسخے دا لکھاری بدلو"
+}
